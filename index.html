@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>استبيان حصر مرضى</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>استبيان حصر عدد المرضى</h1>
+    <p>يرجى تعبئة البيانات لأغراض إحصائية فقط</p>
+
+    <form id="surveyForm">
+      
+      <label>اسم المستشفى</label>
+      <input type="text" required>
+
+      <label>المدينة</label>
+      <input type="text" required>
+
+      <label>نوع المنشأة</label>
+      <select required>
+        <option value="">اختر</option>
+        <option>حكومي</option>
+        <option>خاص</option>
+        <option>خيري</option>
+      </select>
+
+      <label>عدد المرضى المصابين بالمرض</label>
+      <input type="number" min="0" required>
+
+      <label>الفئة العمرية الأكثر انتشارًا</label>
+      <select required>
+        <option value="">اختر</option>
+        <option>أقل من 18</option>
+        <option>18 - 40</option>
+        <option>41 - 60</option>
+        <option>أكثر من 60</option>
+      </select>
+
+      <label>ملاحظات</label>
+      <textarea rows="4"></textarea>
+
+      <button type="submit">إرسال الاستبيان</button>
+
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
